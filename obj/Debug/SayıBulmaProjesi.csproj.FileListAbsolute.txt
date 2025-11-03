@@ -1,0 +1,8 @@
+C:\Users\ceygo\source\repos\SayıBulmaProjesi\SayıBulmaProjesi\bin\Debug\SayıBulmaProjesi.exe.config
+C:\Users\ceygo\source\repos\SayıBulmaProjesi\SayıBulmaProjesi\bin\Debug\SayıBulmaProjesi.exe
+C:\Users\ceygo\source\repos\SayıBulmaProjesi\SayıBulmaProjesi\bin\Debug\SayıBulmaProjesi.pdb
+C:\Users\ceygo\source\repos\SayıBulmaProjesi\SayıBulmaProjesi\obj\Debug\SayıBulmaProjesi.csproj.AssemblyReference.cache
+C:\Users\ceygo\source\repos\SayıBulmaProjesi\SayıBulmaProjesi\obj\Debug\SayıBulmaProjesi.csproj.CoreCompileInputs.cache
+C:\Users\ceygo\source\repos\SayıBulmaProjesi\SayıBulmaProjesi\obj\Debug\SayıBulmaProjesi.exe
+C:\Users\ceygo\source\repos\SayıBulmaProjesi\SayıBulmaProjesi\obj\Debug\SayıBulmaProjesi.pdb
+C:\Users\ceygo\source\repos\SayıBulmaProjesi\SayıBulmaProjesi\obj\Debug\SayıBulmaProjesi.exe.config
